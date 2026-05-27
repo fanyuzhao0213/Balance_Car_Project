@@ -1,0 +1,10 @@
+#ifndef __BSP_ENCODER_H
+#define __BSP_ENCODER_H
+
+#include "stm32f1xx_hal.h"
+
+void Encoder_Init(void);
+int16_t Encoder_Get(uint8_t MotorNum);
+
+#endif
+
